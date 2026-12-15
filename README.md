@@ -55,6 +55,12 @@
 | GitHub Releases | [最新版本下载](https://github.com/scz2011/jgbox/releases/latest) | 官方主渠道，支持断点续传 |
 | 蓝奏云 | <https://wwbqj.lanzoup.com/jgbox> | 国内备用渠道，访问 GitHub 较慢时使用 |
 
+## 更新方式
+
+- 推荐在 GitHub Releases 下载最新 APK 后直接覆盖安装，收藏、历史与登录状态都会保留
+- 电视端已安装浏览器时，可在「我的 → 下载新版本」中跳转下载页
+- 没有浏览器的设备请参考下方 U 盘安装教程
+
 ## 安装要求
 
 - 系统：**Android 7.0（API 24）及以上**
