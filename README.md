@@ -10,6 +10,8 @@
 [![系统要求](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/scz2011/jgbox/releases/latest)
 [![下载量](https://img.shields.io/github/downloads/scz2011/jgbox/total?style=for-the-badge&label=Downloads&color=00B4D8)](https://github.com/scz2011/jgbox/releases)
 [![平台](https://img.shields.io/badge/TV%20%2F%20%E7%94%B5%E8%A7%86%E7%9B%92%E5%AD%90-18181B?style=for-the-badge)](https://github.com/scz2011/jgbox/releases/latest)
+[![最近提交](https://img.shields.io/github/last-commit/scz2011/jgbox?style=for-the-badge&color=FF6B6B)](https://github.com/scz2011/jgbox/commits/main)
+[![提交活跃度](https://img.shields.io/github/commit-activity/m/scz2011/jgbox?style=for-the-badge&color=F7B801)](https://github.com/scz2011/jgbox/graphs/commit-activity)
 
 ### [⬇️ 立即下载最新版](https://github.com/scz2011/jgbox/releases/latest) ｜ [蓝奏云备用下载](https://wwbqj.lanzoup.com/jgbox)
 
