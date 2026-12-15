@@ -1,0 +1,66 @@
+<div align="center">
+
+<img src="docs/icon.png" width="150" alt="极光影视">
+
+# 极光影视
+
+### 专为大屏而生的 Android TV 影视应用 · 遥控器全链路适配 · 开箱即用
+
+[![最新版本](https://img.shields.io/github/v/release/scz2011/jgbox?style=for-the-badge&color=7C5CFF&label=Release)](https://github.com/scz2011/jgbox/releases/latest)
+[![系统要求](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/scz2011/jgbox/releases/latest)
+[![下载量](https://img.shields.io/github/downloads/scz2011/jgbox/total?style=for-the-badge&label=Downloads&color=00B4D8)](https://github.com/scz2011/jgbox/releases)
+[![平台](https://img.shields.io/badge/TV%20%2F%20%E7%94%B5%E8%A7%86%E7%9B%92%E5%AD%90-18181B?style=for-the-badge)](https://github.com/scz2011/jgbox/releases/latest)
+
+### [⬇️ 立即下载最新版](https://github.com/scz2011/jgbox/releases/latest) ｜ [蓝奏云备用下载](https://wwbqj.lanzoup.com/jgbox)
+
+</div>
+
+---
+
+## 功能特性
+
+- **影视点播**：多站点资源聚合搜索、分类浏览、播放历史与收藏续看
+- **电视直播**：内置 IPTV 直播源，支持频道列表、节目单（EPG）与时移回看
+- **弹幕互动**：支持第三方弹幕接口，可随时开关
+- **强劲播放内核**：基于 Media3 / ExoPlayer，软硬解自由切换
+- **倍速与画面**：0.75x ~ 3x 倍速播放，画面比例、亮度、对比度、饱和度随心调节
+- **极光视觉**：极光主题启动页、品牌图标与「我的」页头部，支持主题色与玻璃质感定制
+- **遥控友好**：所有页面、弹窗、滑块均按 D-pad 焦点导航深度适配，无触摸也能流畅操作
+
+## 下载
+
+| 渠道 | 地址 | 说明 |
+| --- | --- | --- |
+| GitHub Releases | [最新版本下载](https://github.com/scz2011/jgbox/releases/latest) | 官方主渠道，支持断点续传 |
+| 蓝奏云 | <https://wwbqj.lanzoup.com/jgbox> | 国内备用渠道，访问 GitHub 较慢时使用 |
+
+## 安装要求
+
+- 系统：**Android 7.0（API 24）及以上**
+- 设备：Android TV、电视盒子或带遥控器的智能电视
+- 安装包约 90 MB，请预留足够存储空间
+
+## U 盘安装教程
+
+1. 在电脑浏览器打开上面的下载地址，将 APK 文件拷贝到 U 盘
+2. 将 U 盘插入电视的 USB 接口
+3. 打开电视自带的文件管理器（没有的话可在应用市场安装一个），找到 U 盘中的 APK
+4. 首次安装需在 **系统设置 → 安全 → 安装未知来源应用** 中授予文件管理器安装权限
+5. 点击 APK，按屏幕提示完成安装即可使用
+
+> 电视没有文件管理器时，也可在电视自带应用市场中搜索安装「当贝市场」等工具，再通过其文件管理功能找到 U 盘安装包。
+
+## 版本历史
+
+### v1.5.1
+
+- 全新视觉品牌升级：极光主题启动页、应用图标与「我的」页头部统一为极光影视品牌风格
+- 优化播放内核与媒体徽章，修复若干已知问题
+- 修复播放参数弹窗（倍速、解码、画面比例、画面参数等）在遥控器下无法获焦操作的问题
+- 全 App 滑块控件适配电视：无触摸设备自动改为「- / +」步进按钮调节
+- 下载更新改为浏览器 / U 盘引导方式，不再占用应用内安装权限
+
+## 免责声明
+
+- 本仓库仅发布安装包，不内置任何影视资源，所有内容均来自用户自行配置的公开网络来源
+- 请仅在合法授权范围内使用，本项目不承担任何内容版权相关责任
